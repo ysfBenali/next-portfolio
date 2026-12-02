@@ -1,6 +1,10 @@
 import { useSyncExternalStore } from 'react';
 
-const useMedia = <T>(queries: string[], values: T[], defaultValue: T): T | null => {
+const useMedia = <T>(
+  queries: string[],
+  values: T[],
+  defaultValue: T,
+): T | null => {
   const subscribe = (onChange: () => void) => {
     const mediaQueryLists = queries.map((q) => window.matchMedia(q));
     mediaQueryLists.forEach((mql) => mql.addListener(onChange));

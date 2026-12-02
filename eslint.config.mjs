@@ -11,11 +11,6 @@ export default defineConfig([
     },
   },
   globalIgnores([
-    // Default ignores of eslint-config-next
-    '.next/**',
-    'out/**',
-    'build/**',
-    'next-env.d.ts',
     // Generated GitHub GraphQL types
     'src/generated/graphql.d.ts',
     'src/generated/github-schema-loader.js',

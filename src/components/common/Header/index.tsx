@@ -62,7 +62,7 @@ const Header = ({
               src={avatar}
               width={150}
               height={150}
-              priority={true}
+              preload={true}
               placeholder="blur"
               quality={90}
             />

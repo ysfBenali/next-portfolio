@@ -32,7 +32,9 @@ const useDarkMode = (): {
     const localTheme = window.localStorage.getItem('theme') as Theme;
 
     if (localTheme) {
-      // The stored theme is only readable after hydration.
+      // Unlike useMedia, this is not a pure read of an external store: ToggleTheme
+      // also sets the theme. localStorage is re-read only on mount and when
+      // prefersDarkMode changes; useSyncExternalStore would re-read it every render.
       // eslint-disable-next-line react-hooks/set-state-in-effect
       setTheme(localTheme);
     } else if (prefersDarkMode) {

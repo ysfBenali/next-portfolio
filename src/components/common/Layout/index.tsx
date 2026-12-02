@@ -4,13 +4,13 @@ import React, { useState, useEffect, useSyncExternalStore } from 'react';
 import Header from '../Header';
 import Footer from '../Footer';
 
-const subscribe = () => () => {};
+const noopSubscribe = () => () => {};
 
 const Layout = ({ children }: { children: React.ReactNode }) => {
   const [open, setOpen] = useState(false);
   // false on the server and while hydrating, true afterwards
   const hasMounted = useSyncExternalStore(
-    subscribe,
+    noopSubscribe,
     () => true,
     () => false,
   );
