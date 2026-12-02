@@ -63,6 +63,7 @@ const Header = ({
               width={150}
               height={150}
               preload={true}
+              fetchPriority="high"
               placeholder="blur"
               quality={90}
             />
