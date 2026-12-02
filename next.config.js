@@ -6,5 +6,8 @@ const withPWA = require('next-pwa')({
 });
 
 module.exports = withPWA({
-  // next.js config
+  images: {
+    // 90 is used by the header avatar; Next.js 16 only allows 75 by default
+    qualities: [75, 90],
+  },
 });
