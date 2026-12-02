@@ -32,6 +32,8 @@ const useDarkMode = (): {
     const localTheme = window.localStorage.getItem('theme') as Theme;
 
     if (localTheme) {
+      // The stored theme is only readable after hydration.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setTheme(localTheme);
     } else if (prefersDarkMode) {
       root.setAttribute('data-theme', 'dark');

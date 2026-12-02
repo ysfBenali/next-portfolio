@@ -111,7 +111,12 @@ const setInitialTheme = `
 
 const RootLayout = ({ children }: { children: React.ReactNode }) => {
   return (
-    <html lang="en" className={`${wotfard.variable}`} suppressHydrationWarning>
+    <html
+      lang="en"
+      className={`${wotfard.variable}`}
+      data-scroll-behavior="smooth"
+      suppressHydrationWarning
+    >
       <head>
         <Script
           id="dark-mode-prevent-flash"
